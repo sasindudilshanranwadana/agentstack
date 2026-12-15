@@ -1,7 +1,7 @@
 # agentstack backup — a tiny Alpine image with just the tools the scripts need.
 # No database client is bundled: dumps run inside the database container itself
 # (via docker-cli + the socket), which keeps the dump version-matched.
-FROM alpine:3.20
+FROM alpine:3.25
 
 RUN apk add --no-cache bash docker-cli sqlite tar gzip coreutils findutils tzdata rclone curl
 
