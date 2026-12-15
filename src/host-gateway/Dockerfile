@@ -2,7 +2,7 @@
 # Python; util-linux provides nsenter, used to run approved commands in the
 # host's namespaces. Reaches the host only when the container is run with
 # pid: host and the matching privileges (see the module's docker-compose.yml).
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends util-linux \
