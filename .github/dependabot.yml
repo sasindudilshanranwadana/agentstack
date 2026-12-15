@@ -1,9 +1,10 @@
 version: 2
 updates:
-  # Keep the base images in every stack module current.
+  # Keep the base images in Dockerfiles current.
   - package-ecosystem: docker
     directories:
-      - "/stacks/**"
+      - "/stacks/recommended/backup"
+      - "/src/host-gateway"
     schedule:
       interval: weekly
     groups:
